@@ -64,7 +64,7 @@ The implementation follows these bundled-plugin patterns:
 Run the plugin tests from a Discourse checkout with the required core support:
 
 ```sh
-LOAD_PLUGINS=1 bin/rspec plugins/discourse-scoped-mentions/spec/requests/users_controller_spec.rb
+LOAD_PLUGINS=1 bin/rspec plugins/discourse-scoped-mentions/spec/integration/users_controller_spec.rb
 LOAD_PLUGINS=1 bin/rspec plugins/discourse-scoped-mentions/spec/system/enable_scoped_mentions_spec.rb
 bin/rspec spec/models/user_search_spec.rb
 bin/rspec spec/requests/users_controller_spec.rb -e '#search_users'
